@@ -1,0 +1,184 @@
+{
+ "domain": "https://dcpower.nhpwr.com",
+ "name": "济南能华机电设备有限公司",
+ "topic": "蓄电池充放电与电力直流电源",
+ "updated": "2026-12-27",
+ "pages": [
+  {
+   "url": "https://dcpower.nhpwr.com/index.html",
+   "type": "page"
+  },
+  {
+   "url": "https://dcpower.nhpwr.com/product.html",
+   "type": "page"
+  },
+  {
+   "url": "https://dcpower.nhpwr.com/industry.html",
+   "type": "page"
+  },
+  {
+   "url": "https://dcpower.nhpwr.com/tech.html",
+   "type": "page"
+  },
+  {
+   "url": "https://dcpower.nhpwr.com/case.html",
+   "type": "page"
+  },
+  {
+   "url": "https://dcpower.nhpwr.com/news.html",
+   "type": "page"
+  },
+  {
+   "url": "https://dcpower.nhpwr.com/about.html",
+   "type": "page"
+  },
+  {
+   "url": "https://dcpower.nhpwr.com/contact.html",
+   "type": "page"
+  },
+  {
+   "url": "https://dcpower.nhpwr.com/product/charge-discharge-power.html",
+   "type": "page"
+  },
+  {
+   "url": "https://dcpower.nhpwr.com/product/formation-power.html",
+   "type": "page"
+  },
+  {
+   "url": "https://dcpower.nhpwr.com/product/dc-operating-power.html",
+   "type": "page"
+  },
+  {
+   "url": "https://dcpower.nhpwr.com/product/capacitor-charging-power.html",
+   "type": "page"
+  },
+  {
+   "url": "https://dcpower.nhpwr.com/product/industrial-charger.html",
+   "type": "page"
+  },
+  {
+   "url": "https://dcpower.nhpwr.com/industry/battery-manufacturing.html",
+   "type": "page"
+  },
+  {
+   "url": "https://dcpower.nhpwr.com/industry/substation-dc.html",
+   "type": "page"
+  },
+  {
+   "url": "https://dcpower.nhpwr.com/industry/energy-storage-test.html",
+   "type": "page"
+  },
+  {
+   "url": "https://dcpower.nhpwr.com/industry/vehicle-charging.html",
+   "type": "page"
+  },
+  {
+   "url": "https://dcpower.nhpwr.com/tech/charge-discharge-regenerative.html",
+   "type": "page"
+  },
+  {
+   "url": "https://dcpower.nhpwr.com/tech/formation-multi-channel.html",
+   "type": "page"
+  },
+  {
+   "url": "https://dcpower.nhpwr.com/tech/dc-system-battery-sizing.html",
+   "type": "page"
+  },
+  {
+   "url": "https://dcpower.nhpwr.com/case/formation-96ch.html",
+   "type": "page"
+  },
+  {
+   "url": "https://dcpower.nhpwr.com/case/battery-cycle-500a.html",
+   "type": "page"
+  },
+  {
+   "url": "https://dcpower.nhpwr.com/case/substation-220v.html",
+   "type": "page"
+  },
+  {
+   "url": "https://dcpower.nhpwr.com/case/forklift-fleet.html",
+   "type": "page"
+  },
+  {
+   "url": "https://dcpower.nhpwr.com/news/n-charge-discharge-selection.html",
+   "type": "page"
+  },
+  {
+   "url": "https://dcpower.nhpwr.com/news/n-formation-ripple.html",
+   "type": "page"
+  },
+  {
+   "url": "https://dcpower.nhpwr.com/news/n-dc-screen-battery.html",
+   "type": "page"
+  },
+  {
+   "url": "https://dcpower.nhpwr.com/news/n-regenerative-grid.html",
+   "type": "page"
+  },
+  {
+   "url": "https://dcpower.nhpwr.com/news/n-industrial-charger-safety.html",
+   "type": "page"
+  },
+  {
+   "url": "https://dcpower.nhpwr.com/en/index.html",
+   "type": "page"
+  }
+ ],
+ "products": [
+  {
+   "name": "蓄电池充放电电源",
+   "url": "https://dcpower.nhpwr.com/product/charge-discharge-power.html",
+   "spec": "0–1000A / 0–600V",
+   "summary": "恒流恒压充电、恒流放电与循环试验，支持能量回馈，用于电池组容量标定与老化。"
+  },
+  {
+   "name": "蓄电池化成电源",
+   "url": "https://dcpower.nhpwr.com/product/formation-power.html",
+   "spec": "多路 0–200A / 0–60V",
+   "summary": "面向电池化成与分容工序，多路独立输出、单路高精度，充放电能量可回馈。"
+  },
+  {
+   "name": "变电站直流操作电源",
+   "url": "https://dcpower.nhpwr.com/product/dc-operating-power.html",
+   "spec": "24–220V / 100–1000Ah",
+   "summary": "变电所、开闭所与工业配电的直流操作电源，模块冗余、电池巡检与告警齐全。"
+  },
+  {
+   "name": "电容储能与脉冲放电电源",
+   "url": "https://dcpower.nhpwr.com/product/capacitor-charging-power.html",
+   "spec": "0–10kV / 0–50kJ/s",
+   "summary": "用于超级电容组、脉冲功率装置的恒功率充电，支持高重复频率与精确终止电压。"
+  },
+  {
+   "name": "工业充电机与试验电源",
+   "url": "https://dcpower.nhpwr.com/product/industrial-charger.html",
+   "spec": "0–500A / 0–1000V",
+   "summary": "叉车、牵引车、机车与船用电池组的充电，多段充电曲线与温度补偿，可选移动式。"
+  }
+ ],
+ "industries": [
+  {
+   "name": "蓄电池制造与化成",
+   "url": "https://dcpower.nhpwr.com/industry/battery-manufacturing.html"
+  },
+  {
+   "name": "变电站与工业配电",
+   "url": "https://dcpower.nhpwr.com/industry/substation-dc.html"
+  },
+  {
+   "name": "储能与电容测试",
+   "url": "https://dcpower.nhpwr.com/industry/energy-storage-test.html"
+  },
+  {
+   "name": "车辆与船舶电池充电",
+   "url": "https://dcpower.nhpwr.com/industry/vehicle-charging.html"
+  }
+ ],
+ "contact": {
+  "tel": "0531-68684888",
+  "mobile": "18766446695",
+  "email": "18766446695@163.com",
+  "address": "济南市高新区联合财富广场 1 号楼 1506"
+ }
+}

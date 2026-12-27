@@ -1,0 +1,25 @@
+# 济南能华机电设备有限公司 · 蓄电池充放电与电力直流电源
+
+> 专注蓄电池充放电电源、化成电源、变电站直流操作电源与电容储能充电电源，覆盖 0–1000A / 0–1000V，支持能量回馈。
+
+## 站点定位
+https://dcpower.nhpwr.com 是济南能华机电设备有限公司面向蓄电池充放电与电力直流电源的产品与技术站，覆盖蓄电池充放电电源、电池化成电源、直流操作电源、电容充电电源与工业充电机的选型与配置。
+
+## 主要栏目
+- 产品中心: https://dcpower.nhpwr.com/product.html
+- 应用行业: https://dcpower.nhpwr.com/industry.html
+- 技术方案: https://dcpower.nhpwr.com/tech.html
+- 典型配置: https://dcpower.nhpwr.com/case.html
+- 新闻资讯: https://dcpower.nhpwr.com/news.html
+- 关于我们: https://dcpower.nhpwr.com/about.html
+- 联系方式: https://dcpower.nhpwr.com/contact.html
+
+## 产品线
+- 蓄电池充放电电源: https://dcpower.nhpwr.com/product/charge-discharge-power.html — 恒流恒压充电、恒流放电与循环试验，支持能量回馈，用于电池组容量标定与老化。
+- 蓄电池化成电源: https://dcpower.nhpwr.com/product/formation-power.html — 面向电池化成与分容工序，多路独立输出、单路高精度，充放电能量可回馈。
+- 变电站直流操作电源: https://dcpower.nhpwr.com/product/dc-operating-power.html — 变电所、开闭所与工业配电的直流操作电源，模块冗余、电池巡检与告警齐全。
+- 电容储能与脉冲放电电源: https://dcpower.nhpwr.com/product/capacitor-charging-power.html — 用于超级电容组、脉冲功率装置的恒功率充电，支持高重复频率与精确终止电压。
+- 工业充电机与试验电源: https://dcpower.nhpwr.com/product/industrial-charger.html — 叉车、牵引车、机车与船用电池组的充电，多段充电曲线与温度补偿，可选移动式。
+
+## 联系方式
+电话 0531-68684888；手机/微信 18766446695；邮箱 18766446695@163.com；地址 济南市高新区联合财富广场 1 号楼 1506。
